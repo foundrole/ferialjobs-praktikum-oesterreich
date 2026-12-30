@@ -1,12 +1,12 @@
 # Ferialjobs, Ferialpraktikum und Praktikum in Österreich
 
-Ferialjobs, Ferialpraktika, Praktika, Abschlussarbeiten sowie Werkstudent- und Trainee-Stellen in Österreich, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 58. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
+Ferialjobs, Ferialpraktika, Praktika, Abschlussarbeiten sowie Werkstudent- und Trainee-Stellen in Österreich, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 68. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
 
-## 58 Stellen nach Kategorie
+## 68 Stellen nach Kategorie
 
-- [Ferialjob und Ferialpraktikum](#ferialjob-und-ferialpraktikum): 16
-- [Werkstudent](#werkstudent): 2
-- [Praktikum](#praktikum): 29
+- [Ferialjob und Ferialpraktikum](#ferialjob-und-ferialpraktikum): 19
+- [Werkstudent](#werkstudent): 3
+- [Praktikum](#praktikum): 35
 - [Abschlussarbeit](#abschlussarbeit): 0
 - [Trainee und Berufseinstieg](#trainee-und-berufseinstieg): 11
 
@@ -25,6 +25,9 @@ Weitere [Ferialjobs auf FoundRole](https://at.foundrole.com/jobs?query=Ferialjob
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Ferialarbeiter\*in bei der Betriebsfeuerwehr der LINZ AG - wir suchen motivierte Schüler\*innen und Student\*innen](https://at.foundrole.com/jobs/ferialarbeiter-bei-der-betriebsfeuerwehr-der-wir-suchen-motivierte-schuler-und-student-at-linz-ag-01a2a80f-1014-77f5-9ca6-2750444e73d9?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | LINZ AG | Linz, Oberösterreich | 2.803 €/Monat | 29.12.2026 |
+| [Ferialarbeiter\*in Müllabfuhr - wir suchen motivierte Schüler\*innen und Student\*innen](https://at.foundrole.com/jobs/ferialarbeiter-mullabfuhr-wir-suchen-motivierte-schuler-und-student-at-linz-ag-01a2a7d0-e3d7-7c9f-980f-1bba20249a50?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | LINZ AG | Linz, Oberösterreich | 2.579 €/Monat | 29.12.2026 |
+| [Ferialarbeiter\*in - wir suchen motivierte Schüler\*innen und Student\*innen](https://at.foundrole.com/jobs/ferialarbeiter-wir-suchen-motivierte-schuler-und-student-at-linz-ag-01a2a789-e4d4-72c7-8385-57160340fe8c?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | LINZ AG | Linz, Oberösterreich | 2.579 €/Monat | 29.12.2026 |
 | [Ferialjob für Pflegestudent\*innen (40h/Woche)](https://at.foundrole.com/jobs/ferialjob-fur-pflegestudent-at-vinzenz-gruppe-01a2c0b2-0c6b-7752-885d-35f1a9038add?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Vinzenz Gruppe | Linz, Oberösterreich | 2.694 €/Monat | 29.12.2026 |
 | [Ferialmitarbeiter\*in für Pflege und Patiententransport (40h/Woche)](https://at.foundrole.com/jobs/ferialmitarbeiter-fur-pflege-und-patiententransport-at-vinzenz-gruppe-01a2c07d-7000-78e8-b4e0-eaddb8b44df4?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Vinzenz Gruppe | Linz, Oberösterreich | 2.431 €/Monat | 29.12.2026 |
 | [Ferialpraktikant Verkauf (m/w/d) Braunauer Straße 27, 5230 Mattighofen](https://at.foundrole.com/jobs/ferialpraktikant-verkauf-braunauer-strasse-27-at-aldi-hofer-01a2bd32-98d6-7c43-bc71-d9e31f2aa188?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | ALDI \| HOFER | Mattighofen, Oberösterreich | 2.396 €/Monat | 27.12.2026 |
@@ -47,17 +50,24 @@ Weitere [Ferialjobs auf FoundRole](https://at.foundrole.com/jobs?query=Ferialjob
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
 | [Werkstudent:in Fahrzeugprojekte](https://at.foundrole.com/jobs/werkstudent-in-fahrzeugprojekte-at-obb-01a2bd45-5703-7796-9c73-9b947d7adbd0?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | ÖBB | Favoriten, Wien | 3.109 €/Monat | 28.12.2026 |
+| [HR Werkstudent (m/w/d)](https://at.foundrole.com/jobs/hr-werkstudent-at-magna-international-01a2a481-ad35-7e0a-8667-d6cbc1ed0bbd?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Magna International | Graz, Steiermark | 2.145 €/Monat | 23.12.2026 |
 | [Werkstudent:in Office Management (m/w/d)](https://at.foundrole.com/jobs/werkstudent-in-office-management-at-jungheinrich-austria-01a2a7c0-bd0c-7081-be7e-6bb2c119cf68?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Jungheinrich Austria | Graz, Steiermark | 2.236 €/Monat | 23.12.2026 |
 
 ## Praktikum
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Verwaltungspraktikum im Bereich Menschenrechtskoordination (Jurist:in) - Bundesministerium für Justiz (Wien)](https://at.foundrole.com/jobs/verwaltungspraktikum-im-bereich-menschenrechtskoordination-at-bundesministerium-fur-justiz-01a2c64d-1b5b-7703-863b-365e07ee7dfe?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Bundesministerium für Justiz | Wien, Wien | 3.635 €/Monat | 30.12.2026 |
 | [Pflichtpraktikant:innen im Bereich HR Governance & HR IT Governance](https://at.foundrole.com/jobs/pflichtpraktikant-innen-im-bereich-hr-governance-and-hr-it-governance-at-obb-01a2c1ad-a251-7b49-9912-6e129409e8ad?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | ÖBB | Wien, Wien | 1.226 €/Monat - 1.557 €/Monat | 29.12.2026 |
 | [Praktikant:in Personalentwicklung (w/m/d)](https://at.foundrole.com/jobs/praktikant-in-personalentwicklung-at-ages-01a2bd43-26f3-7199-a51f-09b335487c0c?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | AGES | Wien, Wien | 1.589 €/Monat | 28.12.2026 |
 | [Verwaltungspraktikum (Vorbereitungsausbildung) im Österreichischen Staatsarchiv (Allgemeines Verwaltungs-, Finanz- und Hofkammerarchiv)](https://at.foundrole.com/jobs/verwaltungspraktikum-im-osterreichischen-staatsarchiv-at-osterr-staatsarchiv-01a2bd28-6638-7dcc-ae36-67c9090cdf09?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Österr.Staatsarchiv | Wien, Wien | 3.635 €/Monat | 28.12.2026 |
 | [Verwaltungspraktikum im Bundesministerium für Landesverteidigung](https://at.foundrole.com/jobs/verwaltungspraktikum-at-bundesministerium-fur-landesverteidigung-01a2bc55-3d45-770e-b6e4-7aa48d0fd339?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Bundesministerium für Landesverteidigung | Wien, Wien | 3.635 €/Monat | 28.12.2026 |
 | [Verwaltungspraktikum als Jurist:in im Bundesministerium für Landesverteidigung](https://at.foundrole.com/jobs/verwaltungspraktikum-als-jurist-in-at-bundesministerium-fur-landesverteidigung-01a2bc55-3d42-728c-9698-29b15c0276a5?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Bundesministerium für Landesverteidigung | Wien, Wien | 3.635 €/Monat | 28.12.2026 |
+| [Praktikant:in in der Rechtsgruppe (w/m/d), Teilzeit (mind. 25h) oder Vollzeit](https://at.foundrole.com/jobs/praktikant-in-at-oberbank-01a2a35b-496e-7e78-857a-8a644aceb5ae?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Oberbank | Linz, Oberösterreich | 2.620 €/Monat | 23.12.2026 |
+| [Praktikant:in in der Rechtsgruppe (w/m/d), Teilzeit (mind. 25h) oder Vollzeit](https://at.foundrole.com/jobs/praktikant-in-at-oberbank-01a2a23c-0094-7a23-a13e-86c5d8b7a4de?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Oberbank | Linz, Oberösterreich | 2.620 €/Monat | 23.12.2026 |
+| [BHÖ; Verwaltungspraktikum](https://at.foundrole.com/jobs/bho-verwaltungspraktikum-at-burghauptmannschaft-osterreich-01a2a8ac-887d-7319-8372-427324d40428?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Burghauptmannschaft Österreich | Wien, Wien | 2.561 €/Monat | 23.12.2026 |
+| [Verwaltungspraktikum bei der Sicherheits- und Verwaltungspolizeilichen Abteilung - SVA 1, Strafamt - der LPD Tirol](https://at.foundrole.com/jobs/verwaltungspraktikum-bei-der-sicherheits-und-verwaltungspolizeilichen-abteilung-sva-1-strafamt-der-lpd-tirol-at-landespolizeidirektion-tirol-01a2a8ac-6a08-70b0-b4a0-888d6828da44?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | landespolizeidirektion tirol | Innsbruck, Tirol | 2.561 €/Monat | 23.12.2026 |
+| [Praktikant:in in der Rechtsgruppe (w/m/d), Teilzeit (mind. 25h) oder Vollzeit](https://at.foundrole.com/jobs/praktikant-in-at-oberbank-cz-01a2a23e-cd17-7533-b0d4-af290d3dcbad?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Oberbank CZ | Linz, Oberösterreich | 2.620 €/Monat | 23.12.2026 |
 | [Praktikant:in Compliance (w/m/d)/Schwerpunkt PEP- und Sanktionsscreening, Teilzeit 15-25 Std/Woche](https://at.foundrole.com/jobs/praktikant-in-compliance-schwerpunkt-pep-und-sanktionsscreening-15-25-std-woche-at-oberbank-01a2a23c-0689-7be0-bfe0-90c06b11f0ee?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Oberbank | Linz, Oberösterreich | 2.620 €/Monat | 23.12.2026 |
 | [Praktikant:in Abteilung General Banking/Markt und Verkauf (w/m/d), Teilzeit (mind. 25 Stunden)](https://at.foundrole.com/jobs/praktikant-in-abteilung-general-banking-markt-und-verkauf-at-oberbank-01a2a23c-0095-71fd-84e4-518853781e52?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Oberbank | Linz, Oberösterreich | 2.620 €/Monat | 23.12.2026 |
 | [Praktikant:in Compliance (w/m/d)/Schwerpunkt PEP- und Sanktionsscreening, Teilzeit 15-25 Std/Woche](https://at.foundrole.com/jobs/praktikant-in-compliance-schwerpunkt-pep-und-sanktionsscreening-15-25-std-woche-at-oberbank-cz-01a2a3de-5639-78d6-b4a4-32cdd8f13426?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | Oberbank CZ | Linz, Oberösterreich | 2.620 €/Monat | 23.12.2026 |
