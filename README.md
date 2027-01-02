@@ -1,10 +1,10 @@
 # Ferialjobs, Ferialpraktikum und Praktikum in Österreich
 
-Ferialjobs, Ferialpraktika, Praktika, Abschlussarbeiten sowie Werkstudent- und Trainee-Stellen in Österreich, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 90. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
+Ferialjobs, Ferialpraktika, Praktika, Abschlussarbeiten sowie Werkstudent- und Trainee-Stellen in Österreich, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 91. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
 
-## 90 Stellen nach Kategorie
+## 91 Stellen nach Kategorie
 
-- [Ferialjob und Ferialpraktikum](#ferialjob-und-ferialpraktikum): 27
+- [Ferialjob und Ferialpraktikum](#ferialjob-und-ferialpraktikum): 28
 - [Werkstudent](#werkstudent): 3
 - [Praktikum](#praktikum): 44
 - [Abschlussarbeit](#abschlussarbeit): 0
@@ -25,6 +25,7 @@ Weitere [Ferialjobs auf FoundRole](https://at.foundrole.com/jobs?query=Ferialjob
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Ferial-Mitarbeiter (m/w/d)](https://at.foundrole.com/jobs/ferial-mitarbeiter-at-mcdonalds-osterreich-01a0b3a0-9228-753b-9a3d-690efc53c72e?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | McDonald's Österreich | Telfs, Tirol | 2.082 €/Monat | 31.12.2026 |
 | [Ferialpraktikant Verkauf (m/w/d) Museumstraße 14, 6020 Innsbruck](https://at.foundrole.com/jobs/ferialpraktikant-verkauf-museumstrasse-14-at-aldi-hofer-01a2c7d6-7eb3-7382-94ad-a5591fd74e32?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | ALDI \| HOFER | Innsbruck, Tirol | 2.396 €/Monat | 29.12.2026 |
 | [Ferialpraktikant Verkauf (m/w/d) St. Pöltner Straße 75-81, 3130 Herzogenburg](https://at.foundrole.com/jobs/ferialpraktikant-verkauf-st-poltner-strasse-75-81-at-aldi-hofer-01a2c7d6-7eb2-7dbc-a2a4-8e5e5ca6d49e?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | ALDI \| HOFER | Herzogenburg, Niederösterreich | 2.396 €/Monat | 29.12.2026 |
 | [Ferialpraktikant Verkauf (m/w/d) Amraserseestraße 56a, 6020 Innsbruck](https://at.foundrole.com/jobs/ferialpraktikant-verkauf-amraserseestrasse-56a-at-aldi-hofer-01a2c7d6-8225-7814-9bd1-4867a4c53c49?utm_source=github&utm_medium=repo&utm_campaign=at-ferialjob-praktikum) | ALDI \| HOFER | Innsbruck, Tirol | 2.396 €/Monat | 29.12.2026 |
